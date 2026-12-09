@@ -1,20 +1,20 @@
 {
-  "name": "varname",
-  "package": "varname",
-  "version": "1.0.0",
-  "title": "مكتبة varname — مكتبة varname للغة APL للغة APL",
-  "description": "مكتبة varname للغة APL. كلمات عربية للغة APL تلف حزمة varname.",
-  "entry": "varname_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "varname"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "varname"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-varname"
+ "name": "varname",
+ "package": "varname",
+ "version": "1.0.0",
+ "title": "مكتبة varname للغة APL",
+ "description": "مكتبة varname للغة APL. كلمات عربية للغة APL تلف حزمة varname.",
+ "entry": "varname_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "varname"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "varname"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-varname"
 }
